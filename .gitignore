@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive files
+tiktok_cookies.json
+youtube_cookies.json
+*.json.bak
+
+# Chrome profile (Selenium)
+.chrome_profile/
+
+# Output files (generated videos, audio, covers)
+output/*.mp4
+output/*.mp3
+output/*.jpg
+output/*.png
+output/*.wav
+output/*.txt
+output/*.gif
+
+# Logs
+logs/*.log
+
+# State files
+.last_category
+
+# Music cache (downloaded from Jamendo)
+assets/music/*.mp3
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
